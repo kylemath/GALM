@@ -1,0 +1,11 @@
+{
+  "id": "GALM",
+  "title": "GALM",
+  "oneLiner": "Generative Adversarial Language Models",
+  "demoUrl": "https://github.com/kylemath/GALM",
+  "screenshot": "https://raw.githubusercontent.com/kylemath/GALM/main/screenshot.png",
+  "kind": "project",
+  "categories": ["LLM", "training", "GAN"],
+  "tags": ["LLM", "training", "GAN"],
+  "status": "published"
+}
