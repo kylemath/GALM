@@ -1,0 +1,126 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+galm-env/
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Data files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model files
+models/*/full_model/
+models/*/checkpoints/
+models/*/*.bin
+models/*/*.pt
+models/*/*.pth
+!models/*/.gitkeep
+
+# Logs and results
+results/logs/*
+results/figures/*
+results/samples/*
+!results/logs/.gitkeep
+!results/figures/.gitkeep
+!results/samples/.gitkeep
+
+# Large result files
+results/*/model_*/*.bin
+results/*/model_*/*.safetensors
+results/*/*.log
+results/*/samples_checkpoint.json
+results/*/samples_over_time.json
+results/*/*/pytorch_model.bin
+results/*/*/*.safetensors
+*.log
+*.pt
+*.pth
+*.ckpt
+
+# Screenshots
+screenshot.png
+*.png
+!docs/*.png
+!manuscript/images/*.png
+
+# Weights & Biases
+wandb/
+
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Cache files
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mac OS
+.DS_Store
+
+# Manuscript build files
+manuscript/*.aux
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.fdb_latexmk
+manuscript/*.fls
+manuscript/*.log
+manuscript/*.out
+manuscript/*.synctex.gz
+manuscript/*.toc
+manuscript/*.pdf 
+# Files added by git-init-repo script
+venv/bin/ruff
+
+results/
